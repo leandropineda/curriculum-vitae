@@ -161,23 +161,23 @@ cv:
         details: Dual, Argentine/Spanish
 
     skills:
-      - label: Leadership
-        details: Engineering management, hiring and technical interviewing, mentoring, agile delivery, engineering process and infrastructure
-      - label: Robotics
-        details: ROS / ROS 2, VDA 5050, multi-vendor robot integration, robot fleet operations (RobOps), simulation (Gazebo, NVIDIA Isaac Sim)
       - label: Programming
         details: Python (asyncio, Pydantic, FastAPI, pytest, uv), JavaScript / Node.js, Go, Bash, C++
+      - label: Robotics
+        details: ROS / ROS 2, VDA 5050, multi-vendor robot integration, robot fleet operations (RobOps), simulation (Gazebo, NVIDIA Isaac Sim)
+      - label: Leadership
+        details: Engineering management, hiring and technical interviewing, mentoring, engineering process and infrastructure
       - label: Cloud & DevOps
         details: Docker, Kubernetes, Helm, Terraform, Ansible, AWS, Redis, ELK
       - label: CI/CD
-        details: GitHub Actions, GitLab CI, Harness, Docker Buildx, pre-commit
+        details: GitHub Actions, GitLab CI, Harness, Docker
       - label: AI
-        details: AI-assisted software development with LLM coding agents (Claude Code)
+        details: AI-assisted software development with LLM coding agents, AI workflows, automations, expert agents and skills.
       - label: Security
         details: Incident response, digital forensics and threat hunting, DevSecOps
 
     interests:
-      - Robotics and robot interoperability, multi-robot fleet management, open source, engineering leadership, systems and enterprise security, purple teaming, microservices, digital electronics, microcontrollers and home automation (ESPHome).
+      - Robotics and robot interoperability, multi-robot fleet management, open source, engineering leadership, systems and enterprise security, purple teaming, microservices, digital electronics, microcontrollers and home automation.
 
 locale:
   language: english
