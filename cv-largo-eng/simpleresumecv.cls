@@ -253,7 +253,8 @@ BoldItalicFont=FreeSerifBoldItalic]
 \vspace{0.225\baselineskip}}
 
 % Macro: BigGap, BigGapNoBreak (big vertical gap between items in the same section).
-\newcommand{\BigGap}{\\[-1.75mm]~&}
+% Was \\[-1.75mm]~&: rows overlapped when built with texlive/texlive:latest-medium (2026).
+\newcommand{\BigGap}{\\\noalign{\vskip 2.45mm}~&}
 \newcommand{\BigGapNoBreak}{\par\vspace{2.45mm}\par}
 
 % Macro: Gap, GapNoBreak (vertical gap between items in the same section).
