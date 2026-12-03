@@ -90,16 +90,24 @@ cv:
           - Network maintenance.
           - "DevOps at project: [webdemobuilder-docker](https://bitbucket.org/sinc-lab/webdemobuilder-docker)"
 
-    courses:
+    courses_and_certifications:
+      - name: Google Cloud Fundamentals - Core Infrastructure
+        date: 2021-12
+        location: Coursera
+      - name: Essential Google Cloud Infrastructure - Foundation
+        location: Coursera
       - name: "[Test of English for International Communication (TOEIC)](https://www.ets.org/toeic)"
         date: 2018-10
         summary: Accepted and trusted by 14,000+ organizations in more than 160 countries, the TOEIC tests assess English-language proficiency across all four language skills needed to succeed in the global workplace - listening, reading, speaking and writing.
+      - name: "[GIAC Certified Forensic Analyst (GCFA)](https://www.credly.com/badges/3b26b130-d265-4d5e-9d8f-cd6fdc95c925/public_url)"
+        start_date: 2018-02
+        end_date: 2022-02
+        location: GIAC
       - name: "[FOR508: Advanced Digital Forensics, Incident Response, and Threat Hunting](https://www.sans.org/course/advanced-incident-response-threat-hunting-training)"
         date: 2018-02
         location: SANS Institute, 6 days
         highlights:
           - "Topics: detect how and when a breach occurred, identify compromised and affected systems, determine what attackers took or changed, contain and remediate incidents, develop key sources of threat intelligence, hunt down additional breaches using knowledge of the adversary."
-          - "Certificate: [youracclaim.com](https://www.youracclaim.com/badges/3b26b130-d265-4d5e-9d8f-cd6fdc95c925/public_url)"
 
     conferences_and_seminars:
       - name: "[AWS re:Inforce](https://reinforce.awsevents.com/)"
@@ -156,21 +164,25 @@ cv:
       - label: Leadership
         details: Engineering management, hiring and technical interviewing, mentoring, agile delivery, engineering process and infrastructure
       - label: Robotics
-        details: ROS / ROS 2, VDA 5050, multi-vendor robot integration, robot fleet operations (RobOps)
+        details: ROS / ROS 2, VDA 5050, multi-vendor robot integration, robot fleet operations (RobOps), simulation (Gazebo, NVIDIA Isaac Sim)
       - label: Programming
-        details: Python (Flask), Bash, C++, Java; TDD and automation
+        details: Python (asyncio, Pydantic, FastAPI, pytest, uv), JavaScript / Node.js, Go, Bash, C++
       - label: Cloud & DevOps
-        details: Docker, Kubernetes, AWS, Terraform, Ansible, Redis, ELK
+        details: Docker, Kubernetes, Helm, Terraform, Ansible, AWS, Redis, ELK
       - label: CI/CD
-        details: GitLab, Jenkins, TeamCity, Harness
+        details: GitHub Actions, GitLab CI, Harness, Docker Buildx, pre-commit
+      - label: AI
+        details: AI-assisted software development with LLM coding agents (Claude Code)
       - label: Security
         details: Incident response, digital forensics and threat hunting, DevSecOps
 
     interests:
-      - Robotics and robot interoperability, multi-robot fleet management, open source, engineering leadership, systems and enterprise security, purple teaming, microservices, digital electronics & microcontrollers.
+      - Robotics and robot interoperability, multi-robot fleet management, open source, engineering leadership, systems and enterprise security, purple teaming, microservices, digital electronics, microcontrollers and home automation (ESPHome).
 
 design:
-  theme: engineeringresumes
+  theme: classic
+  entries:
+    date_and_location_width: 4.6cm
   page:
     top_margin: 0.55in
     bottom_margin: 0.55in
