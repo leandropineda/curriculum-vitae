@@ -1,5 +1,5 @@
 # Short Spanish CV: one page, condensed from ../cv-largo-esp/CV.yaml.
-# Build: see ../README.md
+# Build: see ../README.md (PDF goes to ../output/)
 cv:
   name: Leandro Pineda
   location: Juan José Saer 1180, La Calera (CP 5151), Córdoba, Argentina
@@ -84,17 +84,6 @@ cv:
       - label: Idiomas
         details: Español nativo, Inglés fluido (competencia profesional completa)
 
-design:
-  theme: classic
-  page:
-    top_margin: 0.55in
-    bottom_margin: 0.55in
-  entries:
-    date_and_location_width: 4.6cm
-  header:
-    connections:
-      phone_number_format: international
-
 locale:
   language: spanish
   present: Actualidad
@@ -102,7 +91,8 @@ locale:
 settings:
   render_command:
     output_folder: rendercv_output
-    pdf_path: cv_esp.pdf
+    design: design.yaml
+    pdf_path: ../output/Leandro_Pineda_CV_ES_short.pdf
     dont_generate_markdown: true
     dont_generate_html: true
     dont_generate_png: true

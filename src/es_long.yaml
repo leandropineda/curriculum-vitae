@@ -1,5 +1,5 @@
 # Spanish long CV: mirror of ../cv-largo-eng/CV.yaml, keep both in sync.
-# Build: see ../README.md
+# Build: see ../README.md (PDF goes to ../output/)
 cv:
   name: Leandro Pineda
   location: Juan José Saer 1180, La Calera (CP 5151), Córdoba, Argentina
@@ -179,17 +179,6 @@ cv:
     Intereses:
       - Robótica e interoperabilidad de robots, gestión de flotas multi-robot, open source, liderazgo de ingeniería, seguridad de sistemas y corporativa, purple teaming, microservicios, electrónica digital, microcontroladores y domótica (ESPHome).
 
-design:
-  theme: classic
-  entries:
-    date_and_location_width: 4.6cm
-  page:
-    top_margin: 0.55in
-    bottom_margin: 0.55in
-  header:
-    connections:
-      phone_number_format: international
-
 locale:
   language: spanish
   present: Actualidad
@@ -197,7 +186,8 @@ locale:
 settings:
   render_command:
     output_folder: rendercv_output
-    pdf_path: CV.pdf
+    design: design.yaml
+    pdf_path: ../output/Leandro_Pineda_CV_ES_long.pdf
     dont_generate_markdown: true
     dont_generate_html: true
     dont_generate_png: true

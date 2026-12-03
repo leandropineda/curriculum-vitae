@@ -1,0 +1,11 @@
+# Shared look for all CVs. Change the theme here (classic, sb2nov, moderncv, harvard, ...).
+design:
+  theme: classic
+  entries:
+    date_and_location_width: 4.6cm
+  page:
+    top_margin: 0.55in
+    bottom_margin: 0.55in
+  header:
+    connections:
+      phone_number_format: international
