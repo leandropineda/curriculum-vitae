@@ -2,7 +2,7 @@
 # Build: see ../README.md
 cv:
   name: Leandro Pineda
-  location: Santa Rosa 866, 9F, Córdoba, Argentina
+  location: Juan José Saer 1180, La Calera (CP 5151), Córdoba, Argentina
   email: leandropineda.lp@gmail.com
   phone: "+54 342 4794999"
   social_networks:
@@ -77,12 +77,16 @@ cv:
         details: Conferencia de seguridad informática. Buenos Aires, Argentina.
 
     Habilidades:
+      - label: Liderazgo
+        details: Gestión de equipos, contratación, mentoría, metodologías ágiles
+      - label: Robótica
+        details: ROS / ROS 2, VDA 5050, flotas de robots multi-fabricante (RobOps)
       - label: Programación
-        details: Python, C++, Java, Bash
-      - label: Tecnologías
-        details: Docker, Kubernetes, AWS, Terraform, Ansible, ELK, Jenkins
+        details: Python, Bash, C++, Java
+      - label: Cloud y DevOps
+        details: Docker, Kubernetes, AWS, Terraform, Ansible, Redis, ELK, CI/CD
       - label: Idiomas
-        details: Español nativo, Inglés avanzado
+        details: Español nativo, Inglés fluido (competencia profesional completa)
 
 design:
   theme: engineeringresumes

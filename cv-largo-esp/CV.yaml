@@ -2,7 +2,7 @@
 # Build: see ../README.md
 cv:
   name: Leandro Pineda
-  location: Santa Rosa 866, 9F, Córdoba, Argentina
+  location: Juan José Saer 1180, La Calera (CP 5151), Córdoba, Argentina
   email: leandropineda.lp@gmail.com
   phone: "+54 342 4794999"
   social_networks:
@@ -146,25 +146,34 @@ cv:
 
     Idiomas:
       - label: Inglés
-        details: Avanzado
+        details: Fluido (competencia profesional completa)
       - label: Español
         details: Nativo
       - label: Ciudadanía
         details: Doble, Argentina/Española
 
     Habilidades:
+      - label: Liderazgo
+        details: Gestión de equipos de ingeniería, contratación y entrevistas técnicas, mentoría, metodologías ágiles, procesos e infraestructura de ingeniería
+      - label: Robótica
+        details: ROS / ROS 2, VDA 5050, integración de robots de múltiples fabricantes, operación de flotas de robots (RobOps)
       - label: Programación
-        details: Python, C++, Java, Bash, TDD, Automatización
-      - label: Tecnologías / Frameworks
-        details: Docker, Flask, Kubernetes, AWS, Terraform, Ansible, ELK
-      - label: Otras herramientas
-        details: JIRA, TeamCity, Jenkins
+        details: Python (Flask), Bash, C++, Java; TDD y automatización
+      - label: Cloud y DevOps
+        details: Docker, Kubernetes, AWS, Terraform, Ansible, Redis, ELK
+      - label: CI/CD
+        details: GitLab, Jenkins, TeamCity, Harness
+      - label: Seguridad
+        details: Respuesta a incidentes, análisis forense digital y threat hunting, DevSecOps
 
     Intereses:
-      - Seguridad de sistemas, Purple Teaming, Seguridad corporativa, Microservicios, Electrónica digital y microcontroladores.
+      - Robótica e interoperabilidad de robots, gestión de flotas multi-robot, open source, liderazgo de ingeniería, seguridad de sistemas y corporativa, purple teaming, microservicios, electrónica digital y microcontroladores.
 
 design:
   theme: engineeringresumes
+  page:
+    top_margin: 0.55in
+    bottom_margin: 0.55in
   header:
     connections:
       phone_number_format: international
