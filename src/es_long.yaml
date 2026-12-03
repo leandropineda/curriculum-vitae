@@ -172,7 +172,7 @@ cv:
       - label: CI/CD
         details: GitHub Actions, GitLab CI, Harness, Docker
       - label: IA
-        details: Desarrollo de software asistido por IA con agentes de programación basados en LLM, flujos de trabajo con IA, automatizaciones, agentes expertos y skills.
+        details: Desarrollo de software asistido por IA con agentes de programación basados en LLM, flujos de trabajo con IA, automatizaciones, agentes expertos y skills
       - label: Seguridad
         details: Respuesta a incidentes, análisis forense digital y threat hunting, DevSecOps
 
