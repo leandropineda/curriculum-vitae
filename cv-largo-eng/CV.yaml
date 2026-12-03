@@ -164,12 +164,10 @@ cv:
       - Systems Security, Purple Teaming, Enterprise Security, Microservices, Digital Electronics & Microcontrollers.
 
 design:
-  theme: classic
+  theme: engineeringresumes
   header:
     connections:
       phone_number_format: international
-  entries:
-    date_and_location_width: 4.6cm
 
 locale:
   language: english

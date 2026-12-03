@@ -85,12 +85,10 @@ cv:
         details: Español nativo, Inglés avanzado
 
 design:
-  theme: classic
+  theme: engineeringresumes
   header:
     connections:
       phone_number_format: international
-  entries:
-    date_and_location_width: 4.6cm
 
 locale:
   language: spanish
