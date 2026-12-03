@@ -1,0 +1,184 @@
+# Spanish long CV: mirror of ../cv-largo-eng/CV.yaml, keep both in sync.
+# Build: see ../README.md
+cv:
+  name: Leandro Pineda
+  location: Santa Rosa 866, 9F, Córdoba, Argentina
+  email: leandropineda.lp@gmail.com
+  phone: "+54 342 4794999"
+  social_networks:
+    - network: LinkedIn
+      username: leandropineda-lp
+    - network: GitHub
+      username: leandropineda
+  sections:
+    Educación:
+      - institution: Universidad Nacional del Litoral
+        area: "[Ingeniería en Informática](http://fich.unl.edu.ar/planificaciones/carrera.php?id=3)"
+        degree: Ing.
+        start_date: "2009"
+        end_date: "2018"
+        location: Santa Fe, Argentina
+        highlights:
+          - Facultad de Ingeniería y Ciencias Hídricas. Promedio 8.10.
+          - "Tesis: [Diseño de un sistema de detección de anomalías en redes de computadoras](https://github.com/leandropineda/sketch-ws). Sistema distribuido de detección de comportamiento anómalo, que analiza tráfico de red y logs de servicios como apache y mysql, utilizando técnicas de *data streaming* para procesar en tiempo real datos de distintas fuentes."
+      - institution: E.E.T. Nº 478 "Dr. Nicolás Avellaneda"
+        area: Técnico en Informática Profesional y Personal
+        start_date: "2005"
+        end_date: "2008"
+        location: Santa Fe, Argentina
+        highlights:
+          - Educación Polimodal. Promedio 8.05.
+
+    Experiencia laboral:
+      - company: "[InOrbit, Inc.](https://www.inorbit.ai/)"
+        position: Engineering Manager
+        start_date: 2024-11
+        end_date: present
+        location: Remoto desde Argentina
+        summary: InOrbit es una startup de Silicon Valley que desarrolla una plataforma de operaciones robóticas (RobOps) basada en IA, que permite a las empresas monitorear, gestionar y orquestar flotas de robots autónomos de múltiples fabricantes desde un solo lugar. En más de cinco años crecí de Senior Software Engineer a Engineering Manager, trabajando en software para robots, backend e infraestructura cloud, integraciones con robots de múltiples fabricantes, estándares de interoperabilidad (ROS 2, VDA 5050) y despliegues en clientes enterprise.
+        highlights:
+          - "Liderazgo del equipo de ingeniería: contratación, mentoría, desempeño y crecimiento profesional."
+          - Responsable del proceso de desarrollo de software y de la infraestructura de ingeniería, con foco en velocidad de entrega e impacto.
+          - Contraparte técnica de clientes y fabricantes de robots en despliegues de flotas a nivel enterprise.
+      - company: "[InOrbit, Inc.](https://www.inorbit.ai/)"
+        position: Staff Software Engineer
+        start_date: 2024-04
+        end_date: 2024-11
+        location: Remoto desde Argentina
+        highlights:
+          - Liderazgo técnico en arquitectura, performance y escalabilidad de la plataforma.
+          - Definición de prioridades de producto e ingeniería; coaching y mentoría de ingenieros.
+      - company: "[InOrbit, Inc.](https://www.inorbit.ai/)"
+        position: Senior Software Engineer
+        start_date: 2021-03
+        end_date: 2024-04
+        location: Remoto desde Argentina
+        highlights:
+          - Diseño y desarrollo de componentes centrales del software de los robots, la plataforma cloud y las integraciones.
+          - Integración de robots de múltiples fabricantes y liderazgo de proyectos de onboarding de clientes.
+      - company: "[BinBash - DevOps Cloud Services](https://www.binbash.com.ar/)"
+        position: DevOps Engineer
+        start_date: 2018-11
+        end_date: 2019-07
+        location: Córdoba, Argentina
+        summary: Operación y mantenimiento de infraestructura de clientes en AWS (Kubernetes), construcción de dashboards de telemetría y alertas, y automatización de evaluaciones de seguridad. Fuerte foco en SecOps y automatización con Jenkins, scripting en Python y servicios de AWS.
+        highlights:
+          - Construcción y mantenimiento de infraestructura como código.
+          - Pipelines DevSecOps y automatización.
+          - Administración de clusters Kubernetes.
+      - company: "[McAfee, Inc.](http://www.mcafee.com)"
+        position: Software Engineer Technical Lead
+        start_date: 2017-04
+        end_date: 2021-01
+        location: Córdoba, Argentina
+        summary: Desarrollo de una plataforma cloud para asistir a Security Operation Centers de grandes empresas. Mi rol principal fue desarrollar código Python para recolectar y procesar grandes volúmenes de datos de distintas fuentes y presentarlos de forma útil a analistas de seguridad. Lideré la migración del código a Python 3.
+        highlights:
+          - Desarrollo en Python.
+          - Automatización.
+      - company: "[McAfee, Inc.](http://www.mcafee.com)"
+        position: Software Engineer
+        start_date: 2017-01
+        end_date: 2017-04
+        location: Córdoba, Argentina
+      - company: "[Instituto de Investigación sinc(i)](http://www.sinc.unl.edu.ar)"
+        position: Administrador de sistemas
+        start_date: 2014-08
+        end_date: 2017-01
+        location: Santa Fe, Argentina
+        highlights:
+          - Administración de servidores GNU/Linux.
+          - Mantenimiento de redes.
+          - "DevOps en el proyecto: [webdemobuilder-docker](https://bitbucket.org/sinc-lab/webdemobuilder-docker)"
+
+    Cursos:
+      - name: "[Test of English for International Communication (TOEIC)](https://www.ets.org/toeic)"
+        date: 2018-10
+        summary: Examen aceptado por más de 14.000 organizaciones en más de 160 países, que evalúa el dominio del idioma inglés en las cuatro habilidades necesarias en el ámbito laboral - comprensión auditiva, lectura, expresión oral y escrita.
+      - name: "[FOR508: Advanced Digital Forensics, Incident Response, and Threat Hunting](https://www.sans.org/course/advanced-incident-response-threat-hunting-training)"
+        date: 2018-02
+        location: SANS Institute, 6 días
+        highlights:
+          - "Temáticas: detectar cómo y cuándo ocurrió una intrusión, identificar sistemas comprometidos y afectados, determinar qué tomaron o modificaron los atacantes, contener y remediar incidentes, desarrollar fuentes de inteligencia de amenazas y buscar intrusiones adicionales usando el conocimiento del adversario."
+          - "Certificado: [youracclaim.com](https://www.youracclaim.com/badges/3b26b130-d265-4d5e-9d8f-cd6fdc95c925/public_url)"
+
+    Conferencias y seminarios:
+      - name: "[AWS re:Inforce](https://reinforce.awsevents.com/)"
+        date: 2019-06
+        location: Boston, EE.UU.
+        summary: Boston Convention and Exhibition Center, 3 días. Conferencia de AWS enfocada en seguridad cloud, identidad y compliance, con cientos de sesiones técnicas, un keynote del liderazgo de seguridad de AWS y acceso a expertos en seguridad cloud.
+      - name: "[RSA Conference](https://www.rsaconference.com/events/us18)"
+        date: 2018-04
+        location: San Francisco, EE.UU.
+        summary: Moscone Center, 3 días. Eventos de seguridad de la información en todo el mundo, que conectan a los asistentes con líderes de la industria e información relevante.
+      - name: "[Ekoparty Security Conference](https://www.ekoparty.org/acerca-ekoparty.php)"
+        date: 2017-09
+        location: Buenos Aires, Argentina
+        summary: Ciudad Cultural KONEX, 3 días. Se realiza anualmente en Buenos Aires; asistentes y especialistas de todo el mundo conocen las últimas innovaciones tecnológicas, vulnerabilidades y herramientas. Las charlas se traducen simultáneamente al español y al inglés.
+      - name: "[45º JAIIO - Jornadas Argentinas de Informática](http://45jaiio.sadio.org.ar/)"
+        date: 2016-09
+        location: Buenos Aires, Argentina
+        summary: Sociedad Argentina de Informática - Centro Cultural Borges de UNTREF, 3 días. Simposios de uno o dos días, cada uno dedicado a un tema específico, con sesiones paralelas donde se discuten trabajos y resultados de investigaciones, además de conferencias y reuniones con profesionales argentinos y extranjeros.
+      - name: Introduction to Application Security - Microsoft Research
+        date: 2016-07
+        location: Buenos Aires, Argentina
+        summary: Escuela de Ciencias Informáticas - Departamento de Computación, UBA, 5 días. Introduce la mentalidad del adversario (cómo pensar como un atacante) y los tipos de vulnerabilidades más explotados hoy, como buffer overruns, cross-site scripting y SQL injection.
+        highlights:
+          - "Temáticas: Introduction to the adversarial mindset. Memory safety and buffer overruns. Web application security. Privacy. Tools for static and runtime analysis. Hacking for fun and profit: case studies: cars, routers, and other devices."
+          - "Docente: Ben Livshits. Calificación obtenida: 8 (ocho)."
+      - name: Principios de cyber-security para entornos corporativos - Intel Security
+        date: 2016-07
+        location: Buenos Aires, Argentina
+        summary: Escuela de Ciencias Informáticas - Departamento de Computación, UBA, 5 días. Cómo se estructura la seguridad de una empresa para protegerla, y tácticas, técnicas y procedimientos (TTPs) conocidos utilizados en ciber-ataques.
+        highlights:
+          - "Temáticas: Anatomía de un ataque y el *Cyber Kill Chain*. Seguridad en redes e infraestructura de una empresa. Defensa en profundidad. Protegiendo redes corporativas. Protegiendo *endpoints* corporativos."
+          - "Docentes: Matías Cuenca-Acuna, Leonardo Frittelli, Marcelo Lorenzati, María Emilia Torino y Gustavo Yaguez. Calificación obtenida: 10 (diez)."
+      - name: VI Congreso Iberoamericano de Investigadores y Docentes de Derecho e Informática
+        date: 2016-05
+        location: Santa Fe, Argentina
+        summary: Facultad de Ingeniería y Ciencias Hídricas - Universidad Nacional del Litoral, 3 días. Encuentro de docentes e investigadores del Derecho y la Informática, para difundir e impulsar la investigación y generar lazos de cooperación a partir del debate y el intercambio de ideas.
+      - name: El rol de la visión en el emprendimiento
+        date: 2015-02
+        location: Santa Fe, Argentina
+        summary: Secretaría de Vinculación Tecnológica y Desarrollo Productivo - Universidad Nacional del Litoral, 6 horas. La importancia de la misión y la visión para un emprendimiento exitoso, y las principales técnicas y herramientas que facilitan su materialización.
+        highlights:
+          - "Temáticas: Características del emprendedor. La misión del emprendimiento. La visión de futuro del emprendedor. Llevando adelante la misión y la visión: el Plan de Negocios."
+          - "Docentes: Gustavo Miazzi y Hugo Amante."
+
+    Idiomas:
+      - label: Inglés
+        details: Avanzado
+      - label: Español
+        details: Nativo
+      - label: Ciudadanía
+        details: Doble, Argentina/Española
+
+    Habilidades:
+      - label: Programación
+        details: Python, C++, Java, Bash, TDD, Automatización
+      - label: Tecnologías / Frameworks
+        details: Docker, Flask, Kubernetes, AWS, Terraform, Ansible, ELK
+      - label: Otras herramientas
+        details: JIRA, TeamCity, Jenkins
+
+    Intereses:
+      - Seguridad de sistemas, Purple Teaming, Seguridad corporativa, Microservicios, Electrónica digital y microcontroladores.
+
+design:
+  theme: classic
+  header:
+    connections:
+      phone_number_format: international
+  entries:
+    date_and_location_width: 4.6cm
+
+locale:
+  language: spanish
+  present: Actualidad
+
+settings:
+  render_command:
+    output_folder: rendercv_output
+    pdf_path: CV.pdf
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true
