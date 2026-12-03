@@ -71,16 +71,16 @@ cv:
         details: Advanced Digital Forensics, Incident Response, and Threat Hunting.
 
     Habilidades:
-      - label: Liderazgo
-        details: Gestión de equipos, contratación, mentoría, metodologías ágiles
-      - label: Robótica
-        details: ROS / ROS 2, VDA 5050, flotas multi-fabricante (RobOps), Gazebo, Isaac Sim
       - label: Programación
         details: Python, JavaScript / Node.js, Go, Bash, C++
+      - label: Robótica
+        details: ROS / ROS 2, VDA 5050, flotas multi-fabricante (RobOps), Gazebo, Isaac Sim
+      - label: Liderazgo
+        details: Gestión de equipos, contratación, mentoría
       - label: Cloud y DevOps
         details: Docker, Kubernetes, Helm, Terraform, AWS, GitHub Actions, GitLab CI
       - label: IA
-        details: Desarrollo asistido por IA con agentes LLM (Claude Code)
+        details: Desarrollo asistido por IA con agentes LLM, flujos de trabajo con IA, automatizaciones, agentes expertos y skills
       - label: Idiomas
         details: Español nativo, Inglés fluido (competencia profesional completa)
 

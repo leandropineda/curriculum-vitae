@@ -161,23 +161,23 @@ cv:
         details: Doble, Argentina/Española
 
     Habilidades:
-      - label: Liderazgo
-        details: Gestión de equipos de ingeniería, contratación y entrevistas técnicas, mentoría, metodologías ágiles, procesos e infraestructura de ingeniería
-      - label: Robótica
-        details: ROS / ROS 2, VDA 5050, integración de robots de múltiples fabricantes, operación de flotas de robots (RobOps), simulación (Gazebo, NVIDIA Isaac Sim)
       - label: Programación
         details: Python (asyncio, Pydantic, FastAPI, pytest, uv), JavaScript / Node.js, Go, Bash, C++
+      - label: Robótica
+        details: ROS / ROS 2, VDA 5050, integración de robots de múltiples fabricantes, operación de flotas de robots (RobOps), simulación (Gazebo, NVIDIA Isaac Sim)
+      - label: Liderazgo
+        details: Gestión de equipos de ingeniería, contratación y entrevistas técnicas, mentoría, procesos e infraestructura de ingeniería
       - label: Cloud y DevOps
         details: Docker, Kubernetes, Helm, Terraform, Ansible, AWS, Redis, ELK
       - label: CI/CD
-        details: GitHub Actions, GitLab CI, Harness, Docker Buildx, pre-commit
+        details: GitHub Actions, GitLab CI, Harness, Docker
       - label: IA
-        details: Desarrollo de software asistido por IA con agentes de programación basados en LLM (Claude Code)
+        details: Desarrollo de software asistido por IA con agentes de programación basados en LLM, flujos de trabajo con IA, automatizaciones, agentes expertos y skills
       - label: Seguridad
         details: Respuesta a incidentes, análisis forense digital y threat hunting, DevSecOps
 
     Intereses:
-      - Robótica e interoperabilidad de robots, gestión de flotas multi-robot, open source, liderazgo de ingeniería, seguridad de sistemas y corporativa, purple teaming, microservicios, electrónica digital, microcontroladores y domótica (ESPHome).
+      - Robótica e interoperabilidad de robots, gestión de flotas multi-robot, open source, liderazgo de ingeniería, seguridad de sistemas y corporativa, purple teaming, microservicios, electrónica digital, microcontroladores y domótica.
 
 locale:
   language: spanish
