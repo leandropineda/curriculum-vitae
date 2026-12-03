@@ -1,0 +1,98 @@
+# Short Spanish CV: one page, condensed from ../cv-largo-esp/CV.yaml.
+# Build: see ../README.md (PDF goes to ../output/)
+cv:
+  name: Leandro Pineda
+  location: Juan José Saer 1180, La Calera (CP 5151), Córdoba, Argentina
+  email: leandropineda.lp@gmail.com
+  phone: "+54 342 4794999"
+  social_networks:
+    - network: LinkedIn
+      username: leandropineda-lp
+    - network: GitHub
+      username: leandropineda
+  sections:
+    Experiencia:
+      - company: "[InOrbit, Inc.](https://www.inorbit.ai/)"
+        position: Engineering Manager
+        start_date: 2024-11
+        end_date: present
+        location: Remoto desde Argentina
+        summary: Plataforma de operaciones robóticas (RobOps) basada en IA para monitorear, gestionar y orquestar flotas de robots de múltiples fabricantes. Liderazgo del equipo de ingeniería, del proceso de desarrollo y de la infraestructura de ingeniería; contraparte técnica en despliegues enterprise.
+      - company: "[InOrbit, Inc.](https://www.inorbit.ai/)"
+        position: Senior / Staff Software Engineer
+        start_date: 2021-03
+        end_date: 2024-11
+        location: Remoto desde Argentina
+        summary: Software para robots, plataforma cloud e integraciones con robots de múltiples fabricantes; liderazgo técnico en arquitectura, performance y escalabilidad, y mentoría de ingenieros.
+      - company: "[BinBash](https://www.binbash.com.ar/)"
+        position: DevOps Engineer
+        start_date: 2018-11
+        end_date: 2019-07
+        location: Córdoba, Argentina
+        summary: Infraestructura como código en AWS y Kubernetes, pipelines DevSecOps, dashboards de telemetría y alertas.
+      - company: "[McAfee, Inc.](http://www.mcafee.com)"
+        position: Software Engineer / Technical Lead
+        start_date: 2017-01
+        end_date: 2021-01
+        location: Córdoba, Argentina
+        summary: Plataforma cloud para Security Operation Centers - procesamiento de grandes volúmenes de datos en Python. Lideré la migración del código a Python 3.
+      - company: "[Instituto de Investigación sinc(i)](http://www.sinc.unl.edu.ar)"
+        position: Administrador de sistemas
+        start_date: 2014-08
+        end_date: 2017-01
+        location: Santa Fe, Argentina
+        summary: Administración de servidores GNU/Linux y redes. Microservicios con Docker.
+
+    Educación:
+      - institution: Universidad Nacional del Litoral
+        area: Ingeniería en Informática
+        degree: Ing.
+        start_date: "2009"
+        end_date: "2018"
+        location: Santa Fe, Argentina
+        summary: Promedio 8.10.
+      - institution: E.E.T. Nº 478 "Dr. Nicolás Avellaneda"
+        area: Técnico en Informática Personal y Profesional
+        start_date: "2005"
+        end_date: "2008"
+        location: Santa Fe, Argentina
+        summary: Promedio 8.05.
+
+    Cursos, certificaciones y congresos:
+      - label: Google Cloud (Dic 2021)
+        details: Google Cloud Fundamentals - Core Infrastructure (Coursera).
+      - label: AWS re:Inforce (Jun 2019)
+        details: Conferencia de seguridad cloud, identidad y compliance. Boston, EE.UU.
+      - label: RSA Conference (Abr 2018)
+        details: Conferencia de seguridad de la información. San Francisco, EE.UU.
+      - label: GIAC GCFA (2018-2022)
+        details: GIAC Certified Forensic Analyst.
+      - label: SANS FOR508 (Feb 2018)
+        details: Advanced Digital Forensics, Incident Response, and Threat Hunting.
+
+    Habilidades:
+      - label: Liderazgo
+        details: Gestión de equipos, contratación, mentoría, metodologías ágiles
+      - label: Robótica
+        details: ROS / ROS 2, VDA 5050, flotas multi-fabricante (RobOps), Gazebo, Isaac Sim
+      - label: Programación
+        details: Python, JavaScript / Node.js, Go, Bash, C++
+      - label: Cloud y DevOps
+        details: Docker, Kubernetes, Helm, Terraform, AWS, GitHub Actions, GitLab CI
+      - label: IA
+        details: Desarrollo asistido por IA con agentes LLM (Claude Code)
+      - label: Idiomas
+        details: Español nativo, Inglés fluido (competencia profesional completa)
+
+locale:
+  language: spanish
+  present: Actualidad
+
+settings:
+  render_command:
+    output_folder: rendercv_output
+    design: design.yaml
+    pdf_path: ../output/Leandro_Pineda_CV_ES_short.pdf
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true

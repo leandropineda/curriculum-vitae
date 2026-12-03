@@ -1,33 +1,32 @@
 # Curriculum Vitae
 
-| Folder | Language | Source | PDF |
-|---|---|---|---|
-| `cv-largo-eng` | English (long) | `CV.tex` | `CV.pdf` |
-| `cv-largo-esp` | Spanish (long) | `CV.tex` | `CV.pdf` |
-| `cv-corto-esp` | Spanish (short, one page) | `cv_esp.tex` | `cv_esp.pdf` |
+Built with [RenderCV](https://github.com/rendercv/rendercv) (MIT licensed): each CV is a YAML file in `src/`, rendered to PDF in `output/`.
 
-The English long CV is the source of truth. Keep the Spanish versions in sync with it.
+| Source | PDF | |
+|---|---|---|
+| `src/en_long.yaml` | `output/Leandro_Pineda_CV_EN_long.pdf` | English, full |
+| `src/en_short.yaml` | `output/Leandro_Pineda_CV_EN_short.pdf` | English, one page |
+| `src/es_long.yaml` | `output/Leandro_Pineda_CV_ES_long.pdf` | Spanish, full |
+| `src/es_short.yaml` | `output/Leandro_Pineda_CV_ES_short.pdf` | Spanish, one page |
+
+`src/en_long.yaml` is the source of truth; keep the other three in sync with it. `src/design.yaml` holds the shared look (theme, margins) for all four.
 
 ## Building the PDFs with Docker
 
-You only need Docker; no local LaTeX install. From the repository root:
+You only need Docker. From the repository root:
 
 ```sh
-docker run --rm -v "$PWD":/w -w /w texlive/texlive:latest-medium sh -c '
-  tlmgr install hyphenat realscripts textpos isodate substr titlesec >/dev/null &&
-  for d in cv-largo-eng:CV cv-largo-esp:CV cv-corto-esp:cv_esp; do
-    (cd "${d%%:*}" &&
-     xelatex -interaction=nonstopmode "${d##*:}.tex" >/dev/null;
-     xelatex -interaction=nonstopmode "${d##*:}.tex" | grep -E "^Output written|^!")
+docker run --rm --network host -v "$PWD":/w -w /w/src python:3.12-slim sh -c '
+  pip install -q --disable-pip-version-check --root-user-action=ignore "rendercv[full]==2.8" &&
+  for cv in en_long en_short es_long es_short; do
+    rendercv render "$cv.yaml" --quiet && echo "built $cv" || echo "FAILED $cv"
   done
-  rm -f */*.aux */*.log */*.out
+  rm -rf rendercv_output
   chown -R '"$(id -u):$(id -g)"' /w'
 ```
 
-Each CV prints `Output written on <file>.pdf (N pages).` when it builds; lines starting with `!` are LaTeX errors. XeLaTeX runs twice so page references ("Page 1 of 3") resolve.
-
 Notes:
 
-- `texlive/texlive:latest-medium` is a few GB on first pull. The `tlmgr install` line adds the packages the medium scheme lacks.
-- To build a single CV, `cd` into its folder and run the two `xelatex` commands for that file only.
-- If a build stops with `File 'xyz.sty' not found`, add the missing package to the `tlmgr install` line.
+- Rendering needs internet access: RenderCV fetches its Typst template from `packages.typst.org`. `--network host` avoids TLS timeouts on hosts where Docker's bridge network has MTU issues (e.g. behind a WireGuard VPN); it is harmless elsewhere.
+- To change the look of all CVs, edit `design.theme` in `src/design.yaml` (`classic`, `sb2nov`, `moderncv`, `harvard`, `engineeringresumes`, ...). See the [RenderCV docs](https://docs.rendercv.com/) for all fields.
+- The short CVs must stay on one page; check the page count after editing them.

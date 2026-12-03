@@ -1,0 +1,97 @@
+# English short CV: one page, condensed from en_long.yaml. Mirrors es_short.yaml.
+# Build: see ../README.md (PDF goes to ../output/)
+cv:
+  name: Leandro Pineda
+  location: Juan José Saer 1180, La Calera (CP 5151), Córdoba, Argentina
+  email: leandropineda.lp@gmail.com
+  phone: "+54 342 4794999"
+  social_networks:
+    - network: LinkedIn
+      username: leandropineda-lp
+    - network: GitHub
+      username: leandropineda
+  sections:
+    professional_experience:
+      - company: "[InOrbit, Inc.](https://www.inorbit.ai/)"
+        position: Engineering Manager
+        start_date: 2024-11
+        end_date: present
+        location: Remote from Argentina
+        summary: AI-powered robot operations (RobOps) platform to monitor, manage and orchestrate fleets of robots from multiple vendors. Lead the engineering team, the development process and engineering infrastructure; technical partner on enterprise deployments.
+      - company: "[InOrbit, Inc.](https://www.inorbit.ai/)"
+        position: Senior / Staff Software Engineer
+        start_date: 2021-03
+        end_date: 2024-11
+        location: Remote from Argentina
+        summary: Robot-side software, cloud platform and multi-vendor robot integrations; technical leadership on architecture, performance and scalability, and mentoring engineers.
+      - company: "[BinBash](https://www.binbash.com.ar/)"
+        position: DevOps Engineer
+        start_date: 2018-11
+        end_date: 2019-07
+        location: Córdoba, Argentina
+        summary: Infrastructure as code on AWS and Kubernetes, DevSecOps pipelines, telemetry dashboards and alerting.
+      - company: "[McAfee, Inc.](http://www.mcafee.com)"
+        position: Software Engineer / Technical Lead
+        start_date: 2017-01
+        end_date: 2021-01
+        location: Córdoba, Argentina
+        summary: Cloud platform for Security Operation Centers - large-scale data processing in Python. Led the code base migration to Python 3.
+      - company: "[Research Institute sinc(i)](http://www.sinc.unl.edu.ar)"
+        position: IT Support Technician
+        start_date: 2014-08
+        end_date: 2017-01
+        location: Santa Fe, Argentina
+        summary: GNU/Linux server and network administration. Docker-based microservices.
+
+    education:
+      - institution: Universidad Nacional del Litoral
+        area: Computer Engineering
+        degree: Eng.
+        start_date: "2009"
+        end_date: "2018"
+        location: Santa Fe, Argentina
+        summary: GPA 8.10.
+      - institution: E.E.T. Nº 478 "Dr. Nicolás Avellaneda"
+        area: Computer Technician
+        start_date: "2005"
+        end_date: "2008"
+        location: Santa Fe, Argentina
+        summary: GPA 8.05.
+
+    Courses, Certifications and Conferences:
+      - label: Google Cloud (Dec 2021)
+        details: Google Cloud Fundamentals - Core Infrastructure (Coursera).
+      - label: AWS re:Inforce (Jun 2019)
+        details: Cloud security, identity and compliance conference. Boston, USA.
+      - label: RSA Conference (Apr 2018)
+        details: Information security conference. San Francisco, USA.
+      - label: GIAC GCFA (2018-2022)
+        details: GIAC Certified Forensic Analyst.
+      - label: SANS FOR508 (Feb 2018)
+        details: Advanced Digital Forensics, Incident Response, and Threat Hunting.
+
+    skills:
+      - label: Leadership
+        details: Team management, hiring, mentoring, agile delivery
+      - label: Robotics
+        details: ROS / ROS 2, VDA 5050, multi-vendor fleets (RobOps), Gazebo, Isaac Sim
+      - label: Programming
+        details: Python, JavaScript / Node.js, Go, Bash, C++
+      - label: Cloud & DevOps
+        details: Docker, Kubernetes, Helm, Terraform, AWS, GitHub Actions, GitLab CI
+      - label: AI
+        details: AI-assisted development with LLM agents (Claude Code)
+      - label: Languages
+        details: Spanish (native), English (fluent, full professional proficiency)
+
+locale:
+  language: english
+
+settings:
+  render_command:
+    output_folder: rendercv_output
+    design: design.yaml
+    pdf_path: ../output/Leandro_Pineda_CV_EN_short.pdf
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true

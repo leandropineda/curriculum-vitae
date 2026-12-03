@@ -1,9 +1,2 @@
-*.aux
-*.log
-*.synctex.gz
-*-blx.bib
-*.bbl
-*.bcf
-*.blg
-*.xml
+rendercv_output/
 .DS_Store
